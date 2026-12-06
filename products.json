@@ -1,0 +1,97 @@
+{
+  "channel": "주방실험실",
+  "handle": "@jubanglab2026",
+  "updatedAt": "2026-12-07",
+  "items": [
+    {
+      "id": "dorco-mychef-scissors",
+      "episode": "분리형 주방가위",
+      "tag": "주방가위 3초 점검",
+      "name": "도루코 마이셰프 올스텐 분리형 주방가위",
+      "priceBand": "1~2만 원대",
+      "image": "./assets/scissors_cutout.png",
+      "specs": [
+        "SUS420J2 올스텐 · 열탕 소독 가능",
+        "90도 도구 없는 원터치 분리 세척",
+        "3.0mm 도톰한 미세 톱니 절삭날"
+      ],
+      "keywords": ["주방가위", "분리형", "도루코", "올스텐", "곰팡이"],
+      "links": []
+    },
+    {
+      "id": "sillymann-airfryer-basket",
+      "episode": "에어프라이어 바스켓",
+      "tag": "1점 리뷰 해부",
+      "name": "실리만 에어프라이어 실리콘 바스켓",
+      "priceBand": "1~2만 원대",
+      "image": "./assets/airfryer_basket_cutout.png",
+      "specs": [
+        "바닥 깊은 기름 배출 홈 구조",
+        "국내 생산 백금 경화 실리콘",
+        "두꺼운 3mm 측벽 · 처짐 방지"
+      ],
+      "keywords": ["에어프라이어", "실리콘", "용기", "바스켓", "실리만"],
+      "links": []
+    },
+    {
+      "id": "cuisinart-3ply-pan",
+      "episode": "스텐팬 관리 팩트",
+      "tag": "스텐팬 오해 팩트",
+      "name": "쿠진아트 통3중 스텐 프라이팬",
+      "priceBand": "5~7만 원대",
+      "image": "./assets/stpan_mid_cutout.png",
+      "specs": [
+        "열전도 고른 통3중 알루미늄 코어",
+        "중약불 예열 · 깔끔한 세척 구조",
+        "인덕션·가스레인지 겸용"
+      ],
+      "keywords": ["스텐팬", "쿠진아트", "예열", "연마제", "통3중"],
+      "links": []
+    },
+    {
+      "id": "kitchenart-3ply-pan",
+      "episode": "스텐팬 3종 비교",
+      "tag": "입문 가성비 · 950g",
+      "name": "키친아트 통3중 스텐팬 (26cm)",
+      "priceBand": "3만 원대",
+      "image": "./assets/stpan_entry_cutout.png",
+      "specs": [
+        "950g 가볍고 부담 없는 입문 무게",
+        "통3중 스테인리스 기본기",
+        "손목 부담 적은 일상 조리용"
+      ],
+      "keywords": ["스텐팬", "키친아트", "가성비", "입문"],
+      "links": []
+    },
+    {
+      "id": "wmf-profi-pan",
+      "episode": "스텐팬 3종 비교",
+      "tag": "균형 중급형 · 1,150g",
+      "name": "WMF 프로피 스텐팬 (28cm)",
+      "priceBand": "7~9만 원대",
+      "image": "./assets/stpan_mid_cutout.png",
+      "specs": [
+        "1,150g 밸런스 잡힌 무게",
+        "크로마간 18/10 부식 방지 강재",
+        "고른 열분포와 단단한 마감"
+      ],
+      "keywords": ["스텐팬", "WMF", "프로피", "크로마간"],
+      "links": []
+    },
+    {
+      "id": "fissler-steel-pan",
+      "episode": "스텐팬 3종 비교",
+      "tag": "묵직한 구이용 · 1,380g",
+      "name": "휘슬러 스텐 프라이팬 (28cm)",
+      "priceBand": "12~15만 원대",
+      "image": "./assets/stpan_pro_cutout.png",
+      "specs": [
+        "1,380g 묵직한 스테이크·구이용 열보존",
+        "두꺼운 바닥으로 고기 시어링 강점",
+        "오래 쓰는 프리미엄 내구성"
+      ],
+      "keywords": ["스텐팬", "휘슬러", "스테이크", "프라이팬"],
+      "links": []
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>주방실험실 · 영상 속 제품 모음</title>
+  <meta name="description" content="유튜브 주방실험실(@jubanglab2026) 영상에서 스펙과 1점 리뷰 기준으로 추린 주방용품 정리 페이지" />
+  <link rel="icon" type="image/png" href="./assets/avatar_800x800.png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <aside class="disclosure-bar" aria-label="경제적 이해관계 안내">
+    <div class="container">
+      <p>
+        <strong>[유료광고 · 제휴 안내]</strong>
+        이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+        또한 링크프라이스 제휴 링크(GS샵·CJ온스타일 등)를 통한 구매 시에도 일정액의 수수료를 제공받습니다.
+      </p>
+    </div>
+  </aside>
+
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <div class="brand">
+        <img src="./assets/avatar_800x800.png" alt="주방실험실 프로필" class="avatar" width="56" height="56" />
+        <div class="brand-text">
+          <div class="brand-row">
+            <h1>주방실험실</h1>
+            <a class="yt-handle" href="https://www.youtube.com/@jubanglab2026" target="_blank" rel="noopener noreferrer">@jubanglab2026 ↗</a>
+          </div>
+          <p class="subtitle">1점 리뷰와 스펙 기준으로 추린 영상 속 주방용품 정리</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="제품 검색 및 필터">
+      <label class="search-wrap" for="searchInput">
+        <span class="sr-only">제품명 또는 영상 주제 검색</span>
+        <input id="searchInput" type="search" placeholder="영상 속 제품명 검색 (예: 실리만, 스텐팬, 도루코)" autocomplete="off" />
+      </label>
+      <div id="filterRow" class="filter-row" role="tablist" aria-label="영상별 필터"></div>
+    </section>
+
+    <section id="productGrid" class="product-grid" aria-live="polite"></section>
+    <p id="emptyState" class="empty-state" hidden>검색어와 일치하는 제품이 없습니다.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>주방실험실</strong> · 공개 스펙 및 실구매 리뷰 분석 기준 정리</p>
+      <p class="footer-note">
+        가격·재고·구성 정보는 판매처 정책에 따라 수시로 변동될 수 있습니다.
+        각 버튼은 리디렉트 없이 쿠팡 파트너스 및 링크프라이스 공식 제휴 링크로 바로 연결됩니다.
+      </p>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
